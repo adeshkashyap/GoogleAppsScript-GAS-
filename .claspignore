@@ -1,0 +1,13 @@
+**/**
+!Code.gs
+!appsscript.json
+.claspignore
+.clasp.json
+package.json
+package-lock.json
+*.md
+node_modules/
+.git/
+.gitignore
+.DS_Store
+

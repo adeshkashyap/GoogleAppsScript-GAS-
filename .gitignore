@@ -1,0 +1,24 @@
+# clasp - don't commit project-specific configuration
+.clasp.json
+
+# Node modules
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Sensitive
+credentials.json
+.env
+
+# Clasp cache
+.clasp/
